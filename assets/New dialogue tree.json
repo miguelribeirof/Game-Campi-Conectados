@@ -1,0 +1,202 @@
+[
+	{
+		"title": "primeiro",
+		"tags": "",
+		"body": "Alguns alunos estão quebrando as regras na biblioteca\nFale com eles!",
+		"position": {
+			"x": 437,
+			"y": 251
+		},
+		"colorID": 0
+	},
+	{
+		"title": "alunos",
+		"tags": "",
+		"body": "Vocês estão descumprindo regras.\n[[ É proibido jogar nos computadores da escola |escolha1]] \n[[ Sair |escolha2]]",
+		"position": {
+			"x": 688,
+			"y": 250
+		},
+		"colorID": 0
+	},
+	{
+		"title": "escolha1",
+		"tags": "",
+		"body": "Entendi! \nJogos eletrônicos são proibidos nos computadores da escola.\nVou parar...",
+		"position": {
+			"x": 809,
+			"y": 31
+		},
+		"colorID": 0
+	},
+	{
+		"title": "escolha2",
+		"tags": "",
+		"body": "Já vai? Até mais, então!",
+		"position": {
+			"x": 1029,
+			"y": 31
+		},
+		"colorID": 0
+	},
+	{
+		"title": "comendo",
+		"tags": "",
+		"body": "Só fazendo um lanchinho enquanto estudo.\n[[ Você não pode comer ou beber na biblioteca. |regra_comer]] \n[[ Sair do diálogo |sair]]",
+		"position": {
+			"x": 1041,
+			"y": 325
+		},
+		"colorID": 0
+	},
+	{
+		"title": "regra_comer",
+		"tags": "",
+		"body": "Eu não sabia!\nEntão é proibido comer e beber dentro da biblioteca...\nObrigada por avisar!",
+		"position": {
+			"x": 1340,
+			"y": 357
+		},
+		"colorID": 0
+	},
+	{
+		"title": "sair",
+		"tags": "",
+		"body": "Já vai? Até mais, então!",
+		"position": {
+			"x": 1467,
+			"y": 140
+		},
+		"colorID": 0
+	},
+	{
+		"title": "escada",
+		"tags": "",
+		"body": "[[ Subir (2º andar)|subir]]\n[[ Descer (térreo) |descer]]",
+		"position": {
+			"x": 828,
+			"y": 840
+		},
+		"colorID": 0
+	},
+	{
+		"title": "subir",
+		"tags": "",
+		"body": "Empty Text",
+		"position": {
+			"x": 948,
+			"y": 620
+		},
+		"colorID": 0
+	},
+	{
+		"title": "descer",
+		"tags": "",
+		"body": "Empty Text",
+		"position": {
+			"x": 1168,
+			"y": 620
+		},
+		"colorID": 0
+	},
+	{
+		"title": "cae",
+		"tags": "",
+		"body": "Olá! Bem-vindo(a) a Coordenadoria de Acesso ao Ensino (CAE)\nO que você procura?\n[[ Preciso sair mais cedo| correto]] \n[[ Sair| incorreto]]\n",
+		"position": {
+			"x": 424,
+			"y": 47
+		},
+		"colorID": 0
+	},
+	{
+		"title": "cae_2",
+		"tags": "",
+		"body": "Você está com o seu responsável legal...\nPrecisarei da autorização de seu responsável.\nIrei entregar os documentos... \nPronto! Até mais!",
+		"position": {
+			"x": 88,
+			"y": 26
+		},
+		"colorID": 0
+	},
+	{
+		"title": "segundo_biblioteca",
+		"tags": "",
+		"body": "Obrigada por isso! \nAgora eles aprenderam algumas regras.\nAliás... \nVocê consegue organizar alguns livros?\nBoa sorte!",
+		"position": {
+			"x": 403,
+			"y": 443
+		},
+		"colorID": 0
+	},
+	{
+		"title": "finalizarBiblioteca",
+		"tags": "",
+		"body": "Muito obrigada!\nEstou ouvindo alguma coisa...\nParece que alguém está chamando você no 1º andar...\nAté mais!",
+		"position": {
+			"x": 97,
+			"y": 239
+		},
+		"colorID": 0
+	},
+	{
+		"title": "professor",
+		"tags": "",
+		"body": "Olá!\nParece que você encontrou uma das salas do campus...\nEstá com calor?\nPegue o controle do ar-condicionado na recepção!",
+		"position": {
+			"x": 61,
+			"y": 460
+		},
+		"colorID": 0
+	},
+	{
+		"title": "primeiro_recepcao",
+		"tags": "",
+		"body": "Olá! \nAqui na recepção você pode usar os [b]achados e perdidos[/b]\nAlém de obter informações sobre a utilização de salas...\nVocê precisa do controle do [b]ar-condicionado[/b]?\nEntendi...\nAntes, você deve terminar um quebra-cabeça.\nBoa sorte!",
+		"position": {
+			"x": 678,
+			"y": 431
+		},
+		"colorID": 0
+	},
+	{
+		"title": "vampiro",
+		"tags": "",
+		"body": "Grrr!\nAntes de conquistar o controle...\nVocê vai precisar resolver um desafio...\nVolte aqui se conseguir...",
+		"position": {
+			"x": 222,
+			"y": 669
+		},
+		"colorID": 0
+	},
+	{
+		"title": "vampiroFinal",
+		"tags": "",
+		"body": "Parece que você conseguiu...\nImpressionante...\nVou entregar o controle do ar-condicionado...\nAté mais...",
+		"position": {
+			"x": 598,
+			"y": -253
+		},
+		"colorID": 0
+	},
+	{
+		"title": "entregarControle",
+		"tags": "",
+		"body": "Obrigado por trazer o controle!\nAgora o ambiente ficará mais agradável. \nParece que estão com problemas no [b]laboratório de informática[/b]...\nVá para o [b]segundo andar[/b] para verificar!",
+		"position": {
+			"x": 516,
+			"y": 681
+		},
+		"colorID": 0
+	},
+	{
+		"title": "vampiroFinal",
+		"tags": "",
+		"body": "Então você conseguiu...\nAté mais...",
+		"position": {
+			"x": 215,
+			"y": 922
+		},
+		"colorID": 0
+	}
+]
