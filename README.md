@@ -44,6 +44,10 @@ O protagonista é um calouro que precisa se adaptar ao novo ambiente e conhecer 
 | Edição de mapas / tilemaps | GDevelop + GIMP |
 | Hospedagem | gd.games |
 
+## Material utilizado
+
+As imagens, vídeos, áudios e fontes usadas nesse projeto estão disponíveis neste **[drive](https://drive.google.com/drive/folders/1ViQdVn8nhBjC8uIBGpFKJnH3pD0ILCdh?usp=sharing)**
+
 ---
 
 ## Créditos e licenças
