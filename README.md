@@ -6,7 +6,7 @@
 
 ## Jogar
 
-Acesse o jogo diretamente pelo navegador: **[Game Campi](COLE_AQUI_O_LINK_DO_JOGO)**
+Acesse o jogo diretamente pelo navegador: **[Game Campi](https://gd.games/games/1de0afc9-79b8-4ca8-9151-1d7ce916f399)**
 ---
 
 ## Sumário
